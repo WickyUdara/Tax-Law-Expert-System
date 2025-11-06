@@ -1,0 +1,319 @@
+// src/components/TaxResult.css
+.tax-result-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* ============ HEADER ============ */
+.result-header {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.result-header h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.result-header p {
+  margin: 0;
+  opacity: 0.95;
+  font-size: 0.9rem;
+}
+
+/* ============ METRICS CONTAINER ============ */
+.metrics-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  background: #fafafa;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.metric {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s ease;
+}
+
+.metric:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #667eea;
+}
+
+.metric.primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+}
+
+.metric-label {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.metric.primary .metric-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.metric-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  word-break: break-word;
+}
+
+.metric-value.secondary {
+  color: #666;
+  font-size: 1.4rem;
+}
+
+.metric.primary .metric-value {
+  color: white;
+  font-size: 1.8rem;
+}
+
+.metric-rate {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 0.75rem;
+  font-weight: 500;
+}
+
+/* ============ BREAKDOWN SECTION ============ */
+.breakdown-section {
+  padding: 2rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.breakdown-section h4 {
+  margin: 0 0 1.5rem 0;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.step-card {
+  background: #f8f9fa;
+  border: 1px solid #e8e8e8;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.step-card:hover {
+  background: #f0f2f7;
+  border-color: #667eea;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.step-slab {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.step-calculation {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.calc-part {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.calc-part .label {
+  font-weight: 500;
+}
+
+.calc-part .value {
+  color: #333;
+  font-weight: 600;
+}
+
+.calc-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #ddd;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #4caf50;
+}
+
+/* ============ RULES SECTION ============ */
+.rules-section {
+  padding: 2rem;
+}
+
+.rules-section details {
+  cursor: pointer;
+}
+
+.rules-section summary {
+  font-weight: 600;
+  color: #333;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: #f0f0f0;
+  user-select: none;
+  transition: all 0.3s ease;
+}
+
+.rules-section summary:hover {
+  background: #e8e8e8;
+  color: #667eea;
+}
+
+.rules-list {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.rule-icon {
+  color: #4caf50;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.rule-text {
+  flex: 1;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 768px) {
+  .metrics-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .breakdown-section {
+    padding: 1.5rem;
+  }
+
+  .steps-container {
+    grid-template-columns: 1fr;
+  }
+
+  .rules-section {
+    padding: 1.5rem;
+  }
+
+  .metric-value {
+    font-size: 1.3rem;
+  }
+
+  .metric-value.secondary {
+    font-size: 1.1rem;
+  }
+
+  .metric.primary .metric-value {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .metrics-container {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .metric {
+    padding: 1rem;
+  }
+
+  .breakdown-section {
+    padding: 1rem;
+  }
+
+  .breakdown-section h4 {
+    font-size: 1rem;
+  }
+
+  .steps-container {
+    gap: 0.75rem;
+  }
+
+  .step-card {
+    padding: 1rem;
+  }
+
+  .rules-section {
+    padding: 1rem;
+  }
+
+  .metric-value {
+    font-size: 1.1rem;
+  }
+
+  .metric-value.secondary {
+    font-size: 1rem;
+  }
+
+  .metric.primary .metric-value {
+    font-size: 1.3rem;
+  }
+}
