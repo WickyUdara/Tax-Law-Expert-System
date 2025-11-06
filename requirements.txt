@@ -1,0 +1,8 @@
+fastapi 
+uvicorn 
+streamlit 
+experta 
+python-dotenv
+google-generativeai 
+pydantic 
+requests
