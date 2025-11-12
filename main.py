@@ -211,7 +211,7 @@ def explain_calculation(request: ExplanationRequest):
             Based on the Sri Lankan tax rules for Year of Assessment 2024/2025:
             
             1. Your gross annual income is Rs. {tax_calc.get('gross_income', 0):,}
-            2. A tax-free relief of Rs. 1,200,000 is first deducted from your income
+            2. A tax-free relief of Rs. 1,800,000 is first deducted from your income
             3. The remaining amount (Rs. {tax_calc.get('taxable_income', 0):,}) is taxed using progressive slabs
             4. Your total tax payable is Rs. {tax_calc.get('tax_payable', 0):,}
             5. This represents an effective tax rate of {tax_calc.get('effective_tax_rate', 0):.2f}% on your gross income
@@ -258,7 +258,7 @@ def chat_endpoint(request: ChatMessage):
         
         TAX RULES CONTEXT (YA 2024/2025):
         - Tax Year: 2024/2025
-        - Tax-Free Relief: Rs. 1,200,000 (increasing to Rs. 1,800,000 from April 1, 2025)
+        - Tax-Free Relief: Rs. 1,800,000 
         - Progressive Tax Slabs: 6%, 12%, 18%, 24%, 30%, 36%
         - Special rates for certain businesses: 40-45%
         - Foreign income rate: 15%

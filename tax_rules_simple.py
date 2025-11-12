@@ -35,7 +35,7 @@ class TaxCalculationEngine:
             self.applicable_rules.append(f'Rule 1 - Income Validation: Accepted income of Rs. {annual_income:,.0f}')
             
             # Rule 2: Apply tax-free relief
-            tax_free_relief = 1_200_000
+            tax_free_relief = 1_800_000
             
             if annual_income <= tax_free_relief:
                 self.taxable_income = 0
