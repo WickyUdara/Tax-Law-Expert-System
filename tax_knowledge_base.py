@@ -13,7 +13,7 @@ class TaxKnowledgeBase:
         return {
             "current_year": "2024/2025",
             "tax_free_relief": {
-                "amount": 1_200_000,
+                "amount": 1_800_000,
                 "description": "Annual tax-free relief for individuals",
                 "upcoming_change": "From April 1, 2025: Rs. 1,800,000"
             },
@@ -315,7 +315,7 @@ class TaxKnowledgeBase:
         return [
             {
                 "question": "What is the annual tax-free relief in Sri Lanka for 2024/2025?",
-                "answer": f"Rs. 1,200,000 (Will increase to Rs. 1,800,000 from April 1, 2025)"
+                "answer": f"Rs. 1,800,000 (increasing from Rs. 1,200,000 from April 1, 2025)"
             },
             {
                 "question": "What are the tax slabs for 2024/2025?",
@@ -369,7 +369,7 @@ class TaxKnowledgeBase:
            - Terminal benefits and foreign income rates
         
         2. TAX RELIEFS & EXEMPTIONS
-           - Tax-free relief: Rs. 1,200,000
+           - Tax-free relief: Rs. 1,800,000
            - Medical expenses relief
            - Housing loan interest relief
            - Life insurance premiums

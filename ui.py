@@ -110,7 +110,7 @@ def get_next_question(step: int, collected_data: Dict) -> Dict:
         response = requests.post(
             f"{API_BASE_URL}/get-question",
             json={"step": step, "collected_data": collected_data},
-            timeout=30
+            timeout=60
         )
         if response.status_code == 200:
             return response.json().get("question", {})
@@ -126,7 +126,7 @@ def calculate_tax(annual_income: float) -> Dict:
         response = requests.post(
             f"{API_BASE_URL}/calculate-tax",
             json={"annual_income": annual_income},
-            timeout=30
+            timeout=60
         )
         if response.status_code == 200:
             return response.json()
@@ -142,7 +142,7 @@ def get_explanation(tax_calculation: Dict, question: str = "") -> str:
         response = requests.post(
             f"{API_BASE_URL}/explain",
             json={"tax_calculation": tax_calculation, "question": question},
-            timeout=30
+            timeout=60
         )
         if response.status_code == 200:
             return response.json().get("explanation", "Unable to generate explanation")
@@ -156,7 +156,7 @@ def chat_with_ai(user_message: str, history: List) -> str:
         response = requests.post(
             f"{API_BASE_URL}/chat",
             json={"user_message": user_message, "conversation_history": history},
-            timeout=30
+            timeout=60
         )
         if response.status_code == 200:
             return response.json().get("response", "Sorry, I couldn't generate a response")
@@ -240,7 +240,7 @@ def main():
         
         with st.expander("Current Tax Rules (YA 2024/2025)"):
             st.markdown("""
-            **Tax-Free Relief:** Rs. 1,200,000 annually
+            **Tax-Free Relief:** Rs. 1,800,000 annually
             
             **Progressive Tax Slabs:**
             - First Rs. 500,000: **6%**

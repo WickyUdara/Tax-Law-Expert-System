@@ -46,13 +46,13 @@ class TaxRulesEngine(KnowledgeEngine):
         self.applicable_rules.append(f'Income Validation: Accepted income of Rs. {income:,.0f}')
     
     # =======================
-    # STEP 2: TAX-FREE RELIEF (Current: Rs. 1,200,000 annually)
+    # STEP 2: TAX-FREE RELIEF (Current: Rs. 1,800,000 annually)
     # =======================
     
     @Rule(TaxFacts(status='income_validated', income=MATCH.income))
     def apply_tax_free_relief(self, income):
-        """Apply tax-free relief of Rs. 1,200,000"""
-        tax_free_relief = 1_200_000
+        """Apply tax-free relief of Rs. 1,800,000"""
+        tax_free_relief = 1_800_000
         if income <= tax_free_relief:
             self.taxable_income = 0
             self.declare(TaxFacts(status='zero_tax', taxable_income=0, gross_income=income))
@@ -149,14 +149,14 @@ class TaxRulesEngine(KnowledgeEngine):
             effective_rate = 0
         
         self.explanations['summary'] = f'''
-TAX CALCULATION SUMMARY
-========================
-Gross Annual Income: Rs. {taxable_income + 1_200_000:,.0f}
-Less: Tax-Free Relief: Rs. 1,200,000
-Taxable Income: Rs. {taxable_income:,.0f}
-Total Tax Payable: Rs. {tax:,.0f}
-Effective Tax Rate: {effective_rate:.2f}%
-'''
+                TAX CALCULATION SUMMARY
+                ========================
+                Gross Annual Income: Rs. {taxable_income + 1_800_000:,.0f}
+                Less: Tax-Free Relief: Rs. 1,800,000
+                Taxable Income: Rs. {taxable_income:,.0f}
+                Total Tax Payable: Rs. {tax:,.0f}
+                Effective Tax Rate: {effective_rate:.2f}%
+                '''
     
     def get_tax_calculation(self):
         """Return calculated tax amount"""
